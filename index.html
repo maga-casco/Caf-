@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Café CIMA | El sabor más alto del café en CABA</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Navbar fija -->
+  <header class="navbar">
+    <div class="logo">
+      <img src="assets/logo.png" alt="Logo de Café CIMA" />
+      <h1>Café CIMA</h1>
+    </div>
+    <nav aria-label="Navegación principal">
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#acerca">Acerca de Nosotros</a></li>
+        <li><a href="#clientes">Nuestros Clientes</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Sidebar -->
+  <aside class="sidebar" aria-label="Sugerencias del menú">
+    <h2>Recomendados del mes</h2>
+    <ul>
+      <li>☕ Latte de avellanas</li>
+      <li>🥐 Croissants de manteca</li>
+      <li>🍰 Cheesecake de frutos rojos</li>
+      <li>🥤 Cold Brew con crema</li>
+    </ul>
+  </aside>
+
+  <!-- Contenido principal -->
+  <main>
+    <!-- Sección Inicio -->
+    <section id="inicio" class="hero">
+      <h2>El sabor más alto del café</h2>
+      <p>Bienvenidos a <strong>Café CIMA</strong>, una cafetería artesanal en el corazón de Buenos Aires. Inspirados en la pasión por el buen café, combinamos granos seleccionados, técnicas de barismo y una atmósfera acogedora para que cada visita sea una experiencia única.</p>
+    </section>
+
+    <!-- Carrusel -->
+    <section class="carousel" aria-label="Galería de imágenes de Café CIMA">
+      <div class="slides">
+        <div class="slide active">
+          <img src="assets/cafe1.jpg" alt="Barista sirviendo café espresso en CIMA" />
+          <p>Disfrutá nuestro espresso de tueste medio, con notas de chocolate y caramelo.</p>
+        </div>
+        <div class="slide">
+          <img src="assets/cafe2.jpg" alt="Interior cálido y moderno de Café CIMA en CABA" />
+          <p>Un espacio pensado para relajarte, trabajar o compartir buenos momentos.</p>
+        </div>
+        <div class="slide">
+          <img src="assets/cafe3.jpg" alt="Taza de café con pastelería artesanal" />
+          <p>Repostería casera hecha con ingredientes frescos y mucho amor.</p>
+        </div>
+      </div>
+      <button class="prev" aria-label="Imagen anterior">⟨</button>
+      <button class="next" aria-label="Imagen siguiente">⟩</button>
+    </section>
+
+    <!-- Acerca de Nosotros -->
+    <section id="acerca">
+      <h2>Acerca de Nosotros</h2>
+      <p>En <strong>Café CIMA</strong> creemos que el café es más que una bebida: es una experiencia que conecta personas. Desde 2023, buscamos ofrecer productos de calidad en un ambiente cálido y elegante, con el sello distintivo del café porteño.</p>
+      <p>Nuestro equipo está formado por baristas apasionados, reposteros artesanales y anfitriones que harán que cada visita se sienta como en casa.</p>
+      <h3>Equipo CIMA</h3>
+      <ul class="integrantes">
+        <li>Magalí Casco</li>
+        <li>Oriana Farías</li>
+        <li>Camila Oyola</li>
+      </ul>
+    </section>
+
+    <!-- Nuestros Clientes -->
+    <section id="clientes">
+      <h2>Nuestros Clientes</h2>
+      <p>Empresas, artistas y vecinos que eligen a <strong>Café CIMA</strong> día a día:</p>
+      <ul class="clientes-lista">
+        <li>Palermo Cowork Café</li>
+        <li>Agencia Creativa BA</li>
+        <li>Universidad de CABA</li>
+        <li>Clientes fieles del barrio de Recoleta</li>
+      </ul>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto">
+      <h2>Contacto</h2>
+      <p>¿Querés hacer un pedido, reservar una mesa o sumarte a nuestro equipo? Escribinos y te responderemos a la brevedad:</p>
+      <form aria-label="Formulario de contacto">
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required />
+
+        <label for="email">Correo electrónico:</label>
+        <input type="email" id="email" name="email" placeholder="tuemail@ejemplo.com" required />
+
+        <label for="mensaje">Mensaje:</label>
+        <textarea id="mensaje" name="mensaje" rows="4" placeholder="Tu mensaje..." required></textarea>
+
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Café CIMA | Todos los derechos reservados</p>
+    <div class="redes">
+      <a href="#" aria-label="Instagram de Café CIMA">Instagram</a> |
+      <a href="#" aria-label="Facebook de Café CIMA">Facebook</a> |
+      <a href="#" aria-label="WhatsApp de Café CIMA">WhatsApp</a>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

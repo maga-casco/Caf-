@@ -1,0 +1,335 @@
+/* ======== Estilos generales ======== */
+:root {
+  --color-fondo: #f4f7fb;          /* Fondo muy claro */
+  --color-principal: #0b1e3a;      /* Azul marino profundo */
+  --color-secundario: #3b5ea7;     /* Azul medio */
+  --color-acento: #5a9bd6;         /* Celeste brillante */
+  --color-texto: #1a2433;          /* Azul grisáceo oscuro */
+  --color-claro: #ffffff;          /* Blanco */
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+  font-family: 'Inter', 'Segoe UI', Roboto, sans-serif;
+}
+
+body {
+  background-color: var(--color-fondo);
+  color: var(--color-texto);
+  display: grid;
+  grid-template-columns: 250px 1fr;
+  grid-template-areas:
+    "navbar navbar"
+    "sidebar main"
+    "footer footer";
+}
+
+/* ======== Navbar ======== */
+.navbar {
+  grid-area: navbar;
+  position: sticky;
+  top: 0;
+  background-color: var(--color-principal);
+  color: var(--color-claro);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.8rem 1.2rem;
+  z-index: 1000;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.2);
+}
+
+.navbar .logo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.navbar .logo img {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+}
+
+.navbar h1 {
+  font-size: 1.25rem;
+  letter-spacing: 0.5px;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+}
+
+.navbar a {
+  color: var(--color-claro);
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.navbar a:hover {
+  color: var(--color-acento);
+}
+
+/* ======== Sidebar ======== */
+.sidebar {
+  grid-area: sidebar;
+  background-color: var(--color-claro);
+  border-right: 3px solid var(--color-secundario);
+  padding: 1.2rem;
+}
+
+.sidebar h2 {
+  color: var(--color-principal);
+  margin-bottom: 0.8rem;
+  font-size: 1.1rem;
+  border-bottom: 1px solid var(--color-secundario);
+  padding-bottom: 0.3rem;
+}
+
+.sidebar ul {
+  list-style: none;
+}
+
+.sidebar li {
+  margin-bottom: 0.6rem;
+  font-size: 0.95rem;
+  transition: color 0.2s ease;
+}
+
+.sidebar li:hover {
+  color: var(--color-acento);
+}
+
+/* ======== Main content ======== */
+main {
+  grid-area: main;
+  padding: 1.5rem;
+}
+
+section {
+  margin-bottom: 2rem;
+}
+
+.hero {
+  text-align: center;
+  background: linear-gradient(135deg, var(--color-secundario), var(--color-principal));
+  color: var(--color-claro);
+  padding: 2rem 1rem;
+  border-radius: 12px;
+  margin-bottom: 2rem;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.hero h2 {
+  font-size: 2rem;
+  margin-bottom: 0.8rem;
+}
+
+/* ======== Carrusel ======== */
+.carousel {
+  position: relative;
+  overflow: hidden;
+  max-width: 100%;
+  border-radius: 12px;
+  margin: 2rem 0;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+}
+
+.carousel .slides {
+  display: flex;
+  transition: transform 0.5s ease;
+}
+
+.slide {
+  min-width: 100%;
+  text-align: center;
+  background-color: var(--color-claro);
+  padding: 1rem;
+}
+
+.slide img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.slide p {
+  margin-top: 0.6rem;
+  color: var(--color-principal);
+  font-weight: 500;
+}
+
+.carousel button {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: var(--color-principal);
+  color: white;
+  border: none;
+  padding: 0.7rem 1rem;
+  cursor: pointer;
+  font-size: 1.2rem;
+  border-radius: 50%;
+  opacity: 0.8;
+  transition: opacity 0.2s, background-color 0.3s;
+}
+
+.carousel button:hover {
+  opacity: 1;
+  background-color: var(--color-acento);
+}
+
+.carousel .prev { left: 10px; }
+.carousel .next { right: 10px; }
+
+/* ======== Secciones informativas ======== */
+#acerca, #clientes {
+  background-color: var(--color-claro);
+  padding: 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+#acerca h2, #clientes h2 {
+  color: var(--color-principal);
+}
+
+#acerca ul, #clientes ul {
+  margin-top: 0.8rem;
+  padding-left: 1rem;
+}
+
+.integrantes li, .clientes-lista li {
+  margin-bottom: 0.5rem;
+}
+
+/* ======== Contacto ======== */
+#contacto form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  background-color: var(--color-claro);
+  padding: 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+#contacto label {
+  font-weight: 600;
+  color: var(--color-principal);
+}
+
+#contacto input,
+#contacto textarea {
+  padding: 0.6rem;
+  border: 1px solid var(--color-secundario);
+  border-radius: 6px;
+  font-size: 0.95rem;
+}
+
+#contacto button {
+  background-color: var(--color-secundario);
+  color: white;
+  border: none;
+  padding: 0.7rem 1.2rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+}
+
+#contacto button:hover {
+  background-color: var(--color-acento);
+}
+
+/* ======== Footer ======== */
+footer {
+  grid-area: footer;
+  background-color: var(--color-principal);
+  color: var(--color-claro);
+  text-align: center;
+  padding: 1.2rem;
+  margin-top: 1rem;
+}
+
+footer .redes a {
+  color: var(--color-acento);
+  text-decoration: none;
+  margin: 0 0.5rem;
+  transition: color 0.3s;
+}
+
+footer .redes a:hover {
+  color: var(--color-secundario);
+}
+
+/* ======== Responsive ======== */
+@media (max-width: 768px) {
+  body {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "navbar"
+      "main"
+      "footer";
+  }
+
+  .sidebar {
+    display: none;
+  }
+
+  .hero h2 {
+    font-size: 1.6rem;
+  }
+
+  nav ul {
+    flex-wrap: wrap;
+    gap: 0.6rem;
+  }
+}
+
+/* ======== Sidebar móvil ======== */
+.mobile-toggle {
+  display: none;
+  position: fixed;
+  top: 70px;
+  right: 15px;
+  background-color: var(--color-secundario);
+  color: white;
+  border: none;
+  padding: 0.6rem 1rem;
+  border-radius: 8px;
+  z-index: 1100;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+@media (max-width: 768px) {
+  .mobile-toggle {
+    display: block;
+  }
+
+  .sidebar {
+    display: block;
+    position: fixed;
+    top: 0;
+    left: -250px;
+    height: 100vh;
+    width: 250px;
+    background-color: var(--color-claro);
+    border-right: 2px solid var(--color-secundario);
+    padding: 1.2rem;
+    transition: left 0.3s ease;
+    z-index: 1000;
+  }
+
+  .sidebar.active {
+    left: 0;
+  }
+}
